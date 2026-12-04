@@ -7,10 +7,10 @@ The analysis uses historical earnings announcements, stock price data, and machi
 
 ## Repository Structure
 
-### `Pipeline/`
+### `Code/`
 Contains the Python scripts used to collect, process, analyze, and model the data.
 
-The pipeline includes:
+The code includes:
 - S&P 500 company selection and sampling.
 - Historical earnings data collection and earnings surprise calculations.
 - Stock price and market benchmark collection.
